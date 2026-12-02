@@ -1,0 +1,26 @@
+.days { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; position: relative; max-width: 46rem; }
+.days::before { content: ""; position: absolute; left: 2.95rem; top: 3rem; bottom: 3rem; width: 3px; background: linear-gradient(180deg, var(--red), var(--green), var(--blue)); opacity: 0.8; z-index: 0; }
+.day { position: relative; z-index: 1; background: var(--card); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 1.2rem; padding: 1.1rem 1.2rem 1.2rem; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.2rem 1.1rem; align-items: center; box-shadow: 0 14px 34px rgba(90, 60, 10, 0.16); }
+.day .tile { width: 3.7rem; height: 3.7rem; border-radius: 1rem; display: grid; place-items: center; color: #fff; grid-row: span 2; box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 8px 20px rgba(0, 0, 0, 0.4); }
+.day.a .tile { background: linear-gradient(180deg, #f0454b, #c01a21); }
+.day.b .tile { background: linear-gradient(180deg, #2fc063, #168a3c); }
+.day.c .tile { background: linear-gradient(180deg, #4a82f5, #1f4fc0); }
+.day .tile .ico { width: 2.1rem; height: 2.1rem; }
+.day .sw { font-style: italic; font-size: 0.84rem; color: var(--muted); }
+.day .dt { font-family: var(--font-display); font-size: clamp(1.3rem, 5vw, 1.6rem); line-height: 1.15; color: var(--gold); font-variant-numeric: tabular-nums; }
+.day .dt small { display: block; font-family: var(--font-body); font-weight: 700; font-size: 0.72rem; color: var(--ink); text-transform: uppercase; letter-spacing: 0.14em; margin-top: 0.15rem; }
+.day .desc { grid-column: 1 / -1; padding-top: 0.8rem; margin-top: 0.4rem; border-top: 1px dashed var(--line); }
+.day .desc b { display: block; font-size: 1.1rem; }
+.day .desc span { color: var(--muted); font-size: 0.95rem; }
+@media (min-width: 900px) {
+  .days { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; gap: 1.6rem; }
+  .days::before { left: 0; right: 0; top: 2.95rem; bottom: auto; width: auto; height: 3px; background: linear-gradient(90deg, var(--red), var(--green), var(--blue)); }
+  .day { display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; padding: 1.4rem; }
+  .day .tile { margin-bottom: 0.6rem; }
+  .day .desc { width: 100%; }
+}
+.nb { margin-top: 2rem; max-width: 46rem; border: 1.5px solid rgba(163, 95, 0, 0.55); border-radius: 1.2rem; padding: 1.1rem 1.2rem; background: rgba(255, 255, 255, 0.82); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.4rem 1rem; align-items: center; box-shadow: 0 0 0 5px rgba(255, 210, 31, 0.28); }
+.nb .mark { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; color: var(--gold); font-weight: 800; font-style: italic; font-size: 1.4rem; line-height: 1; }
+.nb .mark .ico { width: 2.5rem; height: 2.5rem; color: var(--red); }
+.nb p { font-size: 0.95rem; }
+.nb p b { color: var(--gold); }

@@ -1,0 +1,29 @@
+.top { position: sticky; top: 0; z-index: 40; padding-top: env(safe-area-inset-top, 0px); background: rgba(255, 247, 226, 0.88); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.35rem; padding-left: 0; padding-right: 0; }
+.brand { font-family: var(--font-display); font-size: 1.05rem; text-decoration: none; color: var(--gold); white-space: nowrap; letter-spacing: 0.02em; }
+.pill { font-weight: 700; font-size: 0.78rem; letter-spacing: 0.06em; padding: 0.35rem 0.8rem; border-radius: 999px; border: 1px solid rgba(163, 95, 0, 0.5); color: var(--gold); white-space: nowrap; }
+
+/* Bandeau : sur téléphone seulement 4 liens (Accueil, Programme, Trajet, Contact) sur une ligne ; sur PC tous les liens */
+.nav { display: flex; flex-wrap: nowrap; justify-content: space-around; align-items: center; gap: 0.4rem; flex: 1 1 auto; min-width: 0; position: relative; padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); }
+.nav a { flex: none; white-space: nowrap; text-decoration: none; position: relative; }
+.nav a:not(.btn) { font-weight: 700; font-size: 0.88rem; color: var(--muted); padding: 0.5rem 0.2rem; background: none; border: 0; border-radius: 0; transition: color 0.2s, box-shadow 0.2s; }
+@media (max-width: 899px) {
+  .nav a.pc-only { display: none; }
+}
+@media (min-width: 900px) {
+  .top .wrap { padding-block: 0.55rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .top .pill { display: none; }
+  .nav { flex: 0 1 auto; flex-wrap: wrap; justify-content: center; gap: 0.1rem 1.3rem; padding-left: 0; padding-right: 0; }
+  .nav a:not(.btn) { font-weight: 600; font-size: 0.92rem; padding: 0.3rem 0; border-radius: 0; background: none; border: 0; }
+  .nav a:not(.btn):hover { color: var(--gold); }
+}
+.nav a.on { color: var(--gold); box-shadow: inset 0 -3px 0 var(--pink); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 3rem; background: linear-gradient(180deg, var(--sun-hi), #ffc400); color: var(--sun-ink); font: 800 0.98rem var(--font-body); padding: 0.7rem 1.5rem; border: 0; border-radius: 0.85rem; text-decoration: none; cursor: pointer; box-shadow: 0 4px 0 #8f6b00, 0 10px 24px rgba(255, 196, 0, 0.22); transition: transform 0.12s, box-shadow 0.12s; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 2px 0 #8f6b00, 0 6px 16px rgba(255, 196, 0, 0.2); }
+.btn:active { transform: translateY(4px); box-shadow: 0 0 0 #8f6b00; }
+.btn.dark { background: rgba(255, 255, 255, 0.82); color: var(--ink); border: 1.5px solid rgba(163, 95, 0, 0.55); box-shadow: none; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.btn.dark:hover { background: #fff; transform: none; }
+.btn.wa { background: linear-gradient(180deg, #34d36f, #1fa34a); color: #fff; box-shadow: 0 4px 0 #11692d, 0 10px 24px rgba(31, 163, 74, 0.25); }
+.btn.wa:hover { box-shadow: 0 2px 0 #11692d; }
+.btn .ico { width: 1.25rem; height: 1.25rem; }

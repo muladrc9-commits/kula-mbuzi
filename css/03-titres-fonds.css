@@ -1,0 +1,13 @@
+.plank { position: relative; display: inline-block; max-width: 100%; padding: 0.7rem 1.6rem 0.85rem; border: 4px solid var(--wood-edge); border-radius: 8px; transform: rotate(-1deg);
+  background: var(--grain), linear-gradient(180deg, rgba(255, 255, 255, 0.16), transparent 40%), linear-gradient(180deg, var(--wood-1), var(--wood-2));
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.2), inset 0 -4px 0 rgba(0, 0, 0, 0.3), 0 10px 0 rgba(0, 0, 0, 0.35), 0 22px 40px rgba(0, 0, 0, 0.45); }
+.plank::before, .plank::after { content: ""; position: absolute; top: -1.1rem; width: 3px; height: 1.1rem; background: linear-gradient(180deg, #8a6a3a, #e2c48a); }
+.plank::before { left: 16%; }
+.plank::after { right: 16%; }
+.plank h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.45rem, 5.4vw, 2.6rem); line-height: 1.08; color: var(--sun); text-transform: uppercase; -webkit-text-stroke: 5px var(--wood-edge); paint-order: stroke fill; text-shadow: 0 3px 0 var(--wood-edge); }
+.sec-head { display: flex; flex-direction: column; gap: 1.1rem; align-items: flex-start; margin-bottom: 2.2rem; }
+.sec-head p { color: var(--muted); max-width: 40rem; }
+.eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink); display: flex; align-items: center; gap: 0.7rem; }
+.eyebrow::before { content: ""; width: 1.8rem; height: 3px; border-radius: 2px; background: var(--pink); }
+.glow-a { background: radial-gradient(50rem 26rem at 90% 0%, rgba(255, 61, 139, 0.35), transparent 60%), linear-gradient(180deg, #ffcf63 0%, #ff9a6b 55%, #ff7aa0 100%); }
+.glow-b { background: radial-gradient(50rem 26rem at 5% 0%, rgba(255, 255, 255, 0.38), transparent 60%), linear-gradient(180deg, #6fe6da 0%, #2cc0cf 55%, #1e9fc4 100%); }

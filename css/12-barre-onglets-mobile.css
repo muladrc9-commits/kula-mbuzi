@@ -1,0 +1,3 @@
+/* La barre d'onglets du bas est supprimée : le bandeau du haut (css/02) la remplace sur téléphone.
+   Ce fichier peut être supprimé (retire aussi sa ligne <link> dans index.html). */
+.tabs { display: none; }

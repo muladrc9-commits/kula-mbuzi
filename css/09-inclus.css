@@ -1,0 +1,10 @@
+.also { font-size: 1.02rem; max-width: 44rem; margin-bottom: 1.6rem; color: var(--muted); }
+.also b { color: var(--ink); }
+.inc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+@media (min-width: 900px) { .inc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; } }
+.inc-item { background: var(--card); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 1.2rem; padding: 1.3rem 0.8rem 1.2rem; text-align: center; transition: transform 0.2s, border-color 0.2s; }
+.inc-item:hover { transform: translateY(-4px); border-color: rgba(255, 210, 31, 0.6); }
+.inc-item .badge { width: 4rem; height: 4rem; margin: 0 auto 0.7rem; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(180deg, var(--sun-hi), #ffc400); border: 3px solid #fff; color: var(--sun-ink); box-shadow: 0 8px 20px rgba(163, 95, 0, 0.28); }
+.inc-item .badge .ico { width: 2.1rem; height: 2.1rem; }
+.inc-item h3 { font-size: 0.95rem; font-weight: 700; line-height: 1.25; }
+.inc-item p { font-size: 0.8rem; color: var(--muted); }

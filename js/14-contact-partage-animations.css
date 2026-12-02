@@ -1,0 +1,26 @@
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .palm, .palm.tl, .palm.tr, .palm.bl, .palm.br, .palm g, .cloud, .rise, #map .flow, #map .pulse { animation: none; }
+  .btn, .bar i, .inc-item, .tabs a, .drink { transition: none; }
+}
+.contact-grid { max-width: 46rem; gap: 1rem; }
+.person { padding: 1.2rem; display: grid; gap: 1rem; }
+.person .ph { display: flex; align-items: center; gap: 0.9rem; }
+.person .pb { width: 3.2rem; height: 3.2rem; flex: none; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(180deg, var(--sun-hi), #ffc400); border: 3px solid var(--wood-edge); color: var(--sun-ink); }
+.person .pb .ico { width: 1.4rem; height: 1.4rem; }
+.person .num { margin: 0.1rem 0 0; }
+.person .acts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.person .acts .btn { flex: none; width: 100%; padding-inline: 0.6rem; }
+.tuz { max-width: 46rem; margin: 1.4rem 0 0; padding: 0.9rem 1.2rem; text-align: center; font-weight: 800; font-style: italic; font-size: 1.05rem; color: var(--sun); background: var(--wood-2); border: 3px solid var(--wood-edge); border-radius: 0.9rem; box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25); }
+.share-card { max-width: 46rem; margin-top: 1.4rem; padding: 1.2rem; display: grid; gap: 0.9rem; background: var(--card); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 1.2rem; box-shadow: 0 14px 34px rgba(90, 60, 10, 0.14); }
+.share-card h3 { font-size: 1.05rem; font-weight: 800; }
+.share-card .acts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.share-card .btn { width: 100%; padding-inline: 0.6rem; }
+.share-card #shared { font-size: 0.85rem; color: var(--muted); }
+.share-card #shared:empty { display: none; }
+
+/* Téléphone : pas de flou derrière les cartes (très lourd pour un vieux téléphone, rend les animations saccadées).
+   Les cartes restent presque blanches, l'aspect change à peine. */
+@media (max-width: 899px) {
+  *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+}

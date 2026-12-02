@@ -1,0 +1,19 @@
+.pay-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; margin-top: 1.6rem; }
+.pay-grid { max-width: 34rem; }
+.panel { background: var(--card); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 1.2rem; padding: 1.4rem; box-shadow: 0 14px 34px rgba(90, 60, 10, 0.14); }
+.panel h3 { font-size: 1.1rem; font-weight: 800; color: var(--gold); }
+.panel .hint { color: var(--muted); font-size: 0.9rem; }
+
+.btn.big { min-height: 3.4rem; width: 100%; font-size: 1.1rem; justify-content: center; margin-top: 1.1rem; }
+.reserve .alt { margin-top: 0.9rem; font-size: 0.88rem; text-align: center; }
+.reserve .alt a { color: var(--ink); text-underline-offset: 3px; }
+h1, h2, h3, summary, .eyebrow { text-wrap: balance; }
+p, .hint, summary + p { text-wrap: pretty; }
+p { line-height: 1.65; }
+h2, h3 { letter-spacing: 0.005em; }
+
+.hero-reserve { min-height: 3.5rem; font-size: 1.12rem; padding-inline: 2rem; flex: 1 1 100%; }
+@media (min-width: 900px) { .hero-reserve { flex: 0 0 auto; } }
+.fab { position: fixed; right: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(1.2rem + env(safe-area-inset-bottom, 0px)); z-index: 46; display: inline-flex; align-items: center; gap: 0.5rem; min-height: 3.2rem; padding: 0.6rem 1.3rem; border-radius: 999px; background: linear-gradient(180deg, #34d36f, #1fa34a); color: #fff; font: 800 1rem var(--font-body); text-decoration: none; box-shadow: 0 4px 0 #11692d, 0 12px 28px rgba(0, 0, 0, 0.3); transition: opacity 0.25s, transform 0.25s; }
+.fab.off { opacity: 0; transform: translateY(12px); pointer-events: none; }
+@media (min-width: 900px) { .fab { bottom: 1.6rem; right: 1.6rem; } }

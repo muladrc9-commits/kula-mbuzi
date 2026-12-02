@@ -1,0 +1,38 @@
+html { font-size: 14.5px; scroll-padding-top: 3.6rem; }
+body::before { display: none; }
+section { padding-block: 2.4rem; }
+.sec-head { gap: 0.8rem; margin-bottom: 1.5rem; }
+.eyebrow { font-size: 0.68rem; }
+.btn { min-height: 2.7rem; font-size: 0.9rem; padding: 0.55rem 1.2rem; }
+.hero-inner { padding-block: 1.8rem 1.4rem; gap: 1.2rem; }
+.plank { padding: 0.5rem 1.2rem 0.65rem; border-width: 3px; }
+.plank h2 { font-size: clamp(1.05rem, 4.2vw, 1.6rem); -webkit-text-stroke-width: 4px; }
+.banner span { font-size: clamp(1.2rem, 5.4vw, 2.2rem); }
+.sign { padding: 1.2rem 1.3rem 0.9rem; }
+.sign h1 { font-size: clamp(1.7rem, 7.4vw, 3.5rem); -webkit-text-stroke-width: 5px; }
+.sign .sub { font-size: clamp(1.05rem, 4.4vw, 1.9rem); -webkit-text-stroke-width: 3px; }
+.by { padding: 0.8rem 1.3rem 1rem; max-width: 18rem; }
+.by span { font-size: 0.85rem; }
+.by b { font-size: 1.5rem; }
+.gloss { font-size: 0.8rem; }
+.count .label { font-size: 0.66rem; }
+.clock strong { font-size: clamp(1.15rem, 5vw, 1.55rem); }
+.clock small { font-size: 0.6rem; }
+.info .k { font-size: 0.64rem; }
+.info .v { font-size: clamp(0.92rem, 3.2vw, 1.05rem); }
+.info .badge { width: 2.3rem; height: 2.3rem; }
+.info .badge .ico { width: 1.3rem; height: 1.3rem; }
+.day .dt { font-size: clamp(1.05rem, 4.2vw, 1.25rem); }
+.day .desc b { font-size: 1rem; }
+.day .desc span { font-size: 0.88rem; }
+.dist .big { font-size: clamp(1.4rem, 5.5vw, 1.8rem); }
+.person .num { font-size: clamp(1.05rem, 4.2vw, 1.25rem); }
+.panel h3 { font-size: 1rem; }
+.also { font-size: 0.95rem; }
+.stop b { font-size: 0.95rem; }
+@media (min-width: 900px) {
+  html { font-size: 15px; scroll-padding-top: 4rem; }
+  .top .wrap { justify-content: center; }
+  section { padding-block: 3.6rem; }
+  .hero-inner { padding-block: 3rem 2.2rem; }
+}
