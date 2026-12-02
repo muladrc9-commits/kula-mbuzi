@@ -156,8 +156,9 @@
         </div>
       </div>
       <div class="count rise d3">
-        <div class="label">Départ pour Kitutu dans</div>
-        <div class="clock" id="clock" role="timer">
+        <div class="label">Départ pour Kitutu</div>
+        <div class="when"><strong>Jeudi 24 décembre 2026</strong><span>Départ de Kamituga à 8 h</span><small>25/12 : fête à Elila Beach · 26/12 : retour</small></div>
+        <div class="clock" id="clock" hidden style="display:none">
           <div><strong id="cd-d">--</strong><small>jours</small></div>
           <div><strong id="cd-h">--</strong><small>heures</small></div>
           <div><strong id="cd-m">--</strong><small>min</small></div>
@@ -266,7 +267,7 @@
     </div>
     <div class="trip">
       <figure class="map">
-        <svg id="map" viewBox="0 0 440 340" role="img" aria-label="Schéma du trajet par la route N2 entre Kamituga et Kitutu, près de Mwenga"></svg>
+        <svg id="route" viewBox="0 0 440 640" role="img" aria-label="Étapes du trajet : Kamituga, Luliba, Lutunda, Mazozo, Bigombe, Sugulu, Mitobo, Nyamibungu, Kitutu"><path d="M90 50 C 90 84 170 84 170 118 C 170 152 90 152 90 186 C 90 220 170 220 170 254 C 170 288 90 288 90 322 C 90 356 170 356 170 390 C 170 424 90 424 90 458 C 90 492 170 492 170 526 C 170 560 90 560 90 594" fill="none" stroke="rgba(42,26,6,.18)" stroke-width="10" stroke-linecap="round"/><path class="flow" d="M90 50 C 90 84 170 84 170 118 C 170 152 90 152 90 186 C 90 220 170 220 170 254 C 170 288 90 288 90 322 C 90 356 170 356 170 390 C 170 424 90 424 90 458 C 90 492 170 492 170 526 C 170 560 90 560 90 594" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 7"/><circle cx="90" cy="50" r="11" fill="var(--red)" stroke="#fff" stroke-width="4"/><text x="112" y="56" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Kamituga</text><circle cx="170" cy="118" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="192" y="124" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Luliba</text><circle cx="90" cy="186" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="112" y="192" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Lutunda</text><circle cx="170" cy="254" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="192" y="260" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Mazozo</text><circle cx="90" cy="322" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="112" y="328" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Bigombe</text><circle cx="170" cy="390" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="192" y="396" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Sugulu</text><circle cx="90" cy="458" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="112" y="464" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Mitobo</text><circle cx="170" cy="526" r="11" fill="var(--sun)" stroke="#fff" stroke-width="4"/><text x="192" y="532" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Nyamibungu</text><circle cx="90" cy="594" r="11" fill="var(--green)" stroke="#fff" stroke-width="4"/><text x="112" y="600" font-size="17" font-weight="800" fill="var(--ink)" font-family="var(--font-body)">Kitutu</text><text x="112" y="74" font-size="12" font-weight="700" fill="var(--muted)" font-family="var(--font-body)">Départ à 8 h</text><text x="112" y="618" font-size="12" font-weight="700" fill="var(--muted)" font-family="var(--font-body)">Hôtel Elila Beach</text></svg>
         <ul class="legend">
           <li style="--c:var(--red)"><i></i>Aller 24/12</li>
           <li style="--c:var(--green)"><i></i>Fête 25/12</li>
@@ -281,6 +282,7 @@
           <div class="big">45 km</div>
           <p>par la route N2, entre Kamituga et Kitutu.</p>
           <p class="hint">Départ de Kamituga à 8 h le 24 décembre.</p>
+          <p class="hint">Étapes : Kamituga, Luliba, Lutunda, Mazozo, Bigombe, Sugulu, Mitobo, Nyamibungu, Kitutu.</p>
           <p class="hint">Arrivée : KITUTU pont KAMALA, P497+MP, Mwenga.</p>
         </div>
         <div class="cta-row" style="justify-content:flex-start">
