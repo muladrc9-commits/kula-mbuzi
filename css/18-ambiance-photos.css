@@ -11,3 +11,8 @@
 @media (min-width:700px){
   #ambiance .food{grid-template-columns:1fr 1fr;gap:16px}
 }
+
+/* V2.10 : plus de dessins. La fille illustrée et les boissons sans photo sont cachées. */
+#ambiance #scene,#ambiance .scene{display:none!important}
+#ambiance .drinks{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+#ambiance .drink{width:min(260px,100%)}
