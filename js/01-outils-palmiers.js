@@ -1,6 +1,6 @@
 // Outils partagés + dessin des palmiers. À charger en premier.
   var TOTAL = 150000;
-  var DEPART = new Date("2026-12-24T00:00:00+02:00");
+  var DEPART = new Date("2026-12-24T08:00:00+02:00");
 
   function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " FC"; }
   function $(id) { return document.getElementById(id); }
