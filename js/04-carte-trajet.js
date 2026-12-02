@@ -1,4 +1,4 @@
-  (function tripMap() {
+(function tripMap() {
     var svg = $("map"); if (!svg) return;
     var W = 440, H = 340, FONT = "Poppins, system-ui, sans-serif";
     var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -45,11 +45,11 @@
       mk(am, "mpath", { href: "#route" });
     }
 
-    [["Kikamba", 735, 515, "middle"], ["Itula", 872, 476, "end"], ["Mukulungu", 955, 436, "end"], ["Matebo", 1050, 410, "end"],
-     ["Kabilongo", 1118, 338, "end"], ["Bionga", 1232, 290, "start"]].forEach(function (v) {
-      var q = T([v[1], v[2]]);
-      mk(svg, "circle", { cx: q.x, cy: q.y + 3, r: 2, fill: "rgba(255,255,255,0.5)" });
-      txt(q.x, q.y, v[0], v[3], 10, "rgba(255,255,255,0.78)", 600, true);
+    var STOPS = [["Luliba", 4, "end"], ["Lutunda", 7, "start"], ["Mazozo", 11, "end"], ["Bigombe", 14, "start"], ["Sugulu", 18, "end"], ["Mitobo", 21, "start"], ["Nyamibungu", 25, "end", 17]];
+    STOPS.forEach(function (v) {
+      var q = pts[v[1]], left = v[2] === "end";
+      mk(svg, "circle", { cx: q.x, cy: q.y, r: 4.5, fill: "#ffd21f", stroke: "#06110a", "stroke-width": 2 });
+      txt(q.x + (left ? -9 : 9), q.y + (v[3] !== undefined ? v[3] : (left ? -7 : 15)), v[0], v[2], 11, "rgba(255,255,255,0.9)", 700, true);
     });
     var nm = T([1010, 470]); txt(nm.x, nm.y, "N2", "middle", 11, "#ffd21f", 800, true);
 
@@ -68,7 +68,7 @@
     txt(B.x - 18, B.y + 6, "Kitutu", "end", 19, "#fff", 800, true);
     tag(B.x - 18, B.y + 30, "Fête 25/12", "#1fa34a", "end");
     var rt = T([930, 513]); tag(rt.x - 30, rt.y + 34, "Retour 26/12", "#2a62e0", "start");
-    var kmL = T([880, 300]); txt(kmL.x, kmL.y, "67,6 km · 1 h 34", "middle", 14, "#ffd21f", 800, true);
+    var kmL = T([880, 300]); txt(kmL.x, kmL.y, "45 km", "middle", 14, "#ffd21f", 800, true);
     txt(kmL.x, kmL.y + 16, "par la N2", "middle", 10.5, "rgba(255,255,255,0.7)", 600, true);
 
     mk(svg, "path", { d: "M26 20 L34 46 L26 40 L18 46 Z", fill: "#ffd21f" });
