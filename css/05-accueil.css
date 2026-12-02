@@ -51,3 +51,9 @@
 .rise { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 .d1 { animation-delay: 0.05s; } .d2 { animation-delay: 0.2s; } .d3 { animation-delay: 0.35s; } .d4 { animation-delay: 0.5s; }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+/* Date fixe à la place du compte à rebours qui bougeait chaque seconde */
+.when { margin-top: 0.6rem; display: grid; gap: 0.25rem; }
+.when strong { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.25rem, 5.4vw, 1.7rem); line-height: 1.15; color: var(--gold); }
+.when span { font-weight: 800; font-size: 1.05rem; color: var(--ink); }
+.when small { font-size: 0.8rem; color: var(--muted); }
