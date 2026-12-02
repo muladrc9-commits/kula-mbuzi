@@ -104,8 +104,9 @@
   function list() { return [].slice.call(document.querySelectorAll('.gallery .shot:not(.nophoto)')); }
   function show(i) {
     idx = (i + shots.length) % shots.length;
-    img.src = shots[idx].getAttribute('data-full');
     var small = shots[idx].querySelector('img');
+    img.onerror = function () { img.onerror = null; if (small) img.src = small.currentSrc || small.src; };
+    img.src = shots[idx].getAttribute('data-full');
     img.alt = small ? small.alt : '';
   }
   function close() {
