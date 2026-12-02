@@ -5,7 +5,8 @@
   var mq = window.matchMedia("(min-width: 0px)"); // toujours vrai : même fonctionnement sur PC et téléphone
   var body = document.body;
   var secs = Array.prototype.slice.call(document.querySelectorAll("main > section"));
-  var VIEWS = ["programme", "trajet", "inclus", "paiement", "ambiance", "galerie", "faq", "equipe", "contact"];
+  // La liste des écrans vient des sections de la page : un nouvel écran (galerie...) marche sans modifier ce fichier.
+  var VIEWS = secs.map(function (s) { return s.id; }).filter(function (id) { return id && id !== "accueil" && id !== "menu"; });
   var titleEl = document.getElementById("apptitle");
   var tabs = document.querySelectorAll(".tabs a");
 
