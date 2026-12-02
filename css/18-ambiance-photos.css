@@ -1,18 +1,13 @@
-/* L'ambiance : vraies photos (nourriture + boissons). Chargé en dernier. */
-#ambiance .food{display:grid;grid-template-columns:1fr;gap:12px;margin:18px auto 22px;max-width:760px}
-#ambiance .ph{position:relative;margin:0;overflow:hidden;border-radius:18px;aspect-ratio:4/3;
+/* L'ambiance : fille illustrée + une rangée de 3 photos (nourriture et boisson). Chargé en dernier. */
+#ambiance .food{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px auto 22px;max-width:760px}
+#ambiance .ph{position:relative;margin:0;overflow:hidden;border-radius:16px;aspect-ratio:3/4;
   background:linear-gradient(135deg,#ffb35c,#ff3d8b);box-shadow:0 8px 22px rgba(0,0,0,.18)}
 #ambiance .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-#ambiance .ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;color:#fff;
-  font-weight:800;font-size:14px;text-shadow:0 1px 4px rgba(0,0,0,.5);
-  background:linear-gradient(transparent,rgba(0,0,0,.55))}
-#ambiance .drink .tile{position:relative;overflow:hidden}
-#ambiance .drink .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#ambiance .ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 8px 8px;color:#fff;text-align:center;
+  font-weight:800;font-size:12px;line-height:1.2;text-shadow:0 1px 4px rgba(0,0,0,.5);
+  background:linear-gradient(transparent,rgba(0,0,0,.6))}
 @media (min-width:700px){
-  #ambiance .food{grid-template-columns:1fr 1fr;gap:16px}
+  #ambiance .food{gap:16px}
+  #ambiance .ph{border-radius:18px}
+  #ambiance .ph figcaption{font-size:15px;padding:26px 12px 10px}
 }
-
-/* V2.10 : plus de dessins. La fille illustrée et les boissons sans photo sont cachées. */
-#ambiance #scene,#ambiance .scene{display:none!important}
-#ambiance .drinks{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
-#ambiance .drink{width:min(260px,100%)}
