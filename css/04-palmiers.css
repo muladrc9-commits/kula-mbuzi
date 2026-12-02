@@ -1,12 +1,13 @@
 .palm { position: absolute; z-index: 1; width: min(46vw, 470px); height: auto; pointer-events: none; overflow: visible; will-change: transform; -webkit-backface-visibility: hidden; backface-visibility: hidden; transform-origin: 0 0; animation: sway-tl 5.5s ease-in-out infinite alternate; }
 .palm.tl { top: 0; left: 0; }
-.palm.tr { top: 0; right: 0; transform: scaleX(-1); transform-origin: 100% 0; animation-name: sway-tr; }
-.palm.bl { bottom: 0; left: 0; transform: scaleY(-1); transform-origin: 0 100%; animation-name: sway-bl; }
-.palm.br { bottom: 0; right: 0; transform: scale(-1, -1); transform-origin: 100% 100%; animation-name: sway-br; }
+.palm.tr { top: 0; right: 0; transform: translateX(-100%) scaleX(-1); transform-origin: 100% 0; animation-name: sway-tr; }
+.palm.bl { bottom: 0; left: 0; transform: translateY(-100%) scaleY(-1); transform-origin: 0 100%; animation-name: sway-bl; }
+.palm.br { bottom: 0; right: 0; transform: translate(-100%, -100%) scale(-1, -1); transform-origin: 100% 100%; animation-name: sway-br; }
 .palm.sm { width: min(30vw, 250px); opacity: 0.92; }
 /* Le palmier entier bouge d'un seul bloc (fluide, même sur un vieux téléphone) au lieu de chaque palme séparément. */
 .palm g { animation: none; }
 @keyframes sway-tl { from { transform: rotate(-2.4deg); } to { transform: rotate(2.6deg); } }
-@keyframes sway-tr { from { transform: scaleX(-1) rotate(-2.4deg); } to { transform: scaleX(-1) rotate(2.6deg); } }
-@keyframes sway-bl { from { transform: scaleY(-1) rotate(-2.4deg); } to { transform: scaleY(-1) rotate(2.6deg); } }
-@keyframes sway-br { from { transform: scale(-1, -1) rotate(-2.4deg); } to { transform: scale(-1, -1) rotate(2.6deg); } }
+@keyframes sway-tr { from { transform: translateX(-100%) scaleX(-1) rotate(-2.4deg); } to { transform: translateX(-100%) scaleX(-1) rotate(2.6deg); } }
+@keyframes sway-bl { from { transform: translateY(-100%) scaleY(-1) rotate(-2.4deg); } to { transform: translateY(-100%) scaleY(-1) rotate(2.6deg); } }
+@keyframes sway-br { from { transform: translate(-100%, -100%) scale(-1, -1) rotate(-2.4deg); } to { transform: translate(-100%, -100%) scale(-1, -1) rotate(2.6deg); } }
+/* Correctif : les palmiers en miroir (tr, bl, br) sortaient de l'écran car le retournement se faisait autour du coin. Le décalage de -100% les remet en place. */
